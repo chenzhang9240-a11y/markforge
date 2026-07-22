@@ -1,6 +1,6 @@
 # 🔨 MarkForge — 文档锻造工坊
 
-> 将各种文件一键转换为 Markdown，批量处理，本地运行，文件不上传服务器。
+> 将各种文件一键转换为 Markdown — PDF/DOCX/PPTX/图片/EPUB 批量转换 + OCR，批量处理，本地运行，文件不上传服务器。
 
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.59.2-FF4B4B)](https://streamlit.io)
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
