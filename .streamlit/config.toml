@@ -1,0 +1,12 @@
+[server]
+headless = true
+
+[theme]
+primaryColor = "#F0B34B"
+backgroundColor = "#0F1117"
+secondaryBackgroundColor = "#1A1D28"
+textColor = "#E8E6E3"
+font = "sans serif"
+
+[runner]
+fastReruns = true
